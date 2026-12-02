@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Invoice Generator",
+  "description": "An elegant and fully customizable invoice builder for small businesses, supporting multiple templates, custom styling, direct printing, and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,278 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&family=Outfit:wght@400;700;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media print {
+  /* Reset background and margins */
+  body {
+    background-color: white !important;
+    color: #1e293b !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  
+  /* Hide overall structural UI layout */
+  #app-header,
+  #invoice-editor-container,
+  #invoice-history-container,
+  #template-selector-container,
+  #control-toolbar,
+  #tips-panel,
+  footer {
+    display: none !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Unset main viewport grid spacing */
+  #main-viewport-grid {
+    display: block !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+  }
+
+  #preview-column {
+    padding: 0 !important;
+    margin: 0 !important;
+    background: none !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  #invoice-pdf-document {
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 210mm !important;
+    height: 297mm !important;
+    padding: 8mm !important;
+    margin: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: white !important;
+    visibility: visible !important;
+    float: none !important;
+  }
+
+  #invoice-pdf-document.landscape-print-active {
+    width: 297mm !important;
+    height: 210mm !important;
+    padding: 8mm !important;
+  }
+
+  #invoice-pdf-document.pos-print-active {
+    width: 80mm !important;
+    height: auto !important;
+    padding: 4mm !important;
+  }
+
+  #invoice-pdf-document.sticker-print-active {
+    width: 210mm !important;
+    height: 297mm !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    background: #ffffff !important;
+  }
+
+  .sticker-sheet-grid {
+    width: 210mm !important;
+    height: 297mm !important;
+    padding-top: 4.1mm !important;
+    padding-bottom: 4.1mm !important;
+    padding-left: 7.8mm !important;
+    padding-right: 7.8mm !important;
+    display: grid !important;
+    grid-template-columns: 95.4mm 95.4mm !important;
+    grid-template-rows: repeat(6, 45.4mm) !important;
+    column-gap: 3.6mm !important;
+    row-gap: 3.3mm !important;
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    border: none !important;
+    box-shadow: none !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Remove borders, backgrounds, and shadows from all sticker boxes when printing */
+  .sticker-sheet-grid > div {
+    width: 95.4mm !important;
+    height: 45.4mm !important;
+    padding: 2.5mm 4mm !important;
+    box-sizing: border-box !important;
+    border: none !important;
+    border-color: transparent !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+  }
+
+  .empty-sticker-box {
+    visibility: hidden !important;
+    opacity: 0 !important;
+    border: none !important;
+    border-width: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+  }
+
+  /* Enable CSS custom backgrounds & colored rows/decorations in browser print previews */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+
+  /* Hide all input and textarea placeholders when printing */
+  input::placeholder,
+  textarea::placeholder {
+    color: transparent !important;
+    opacity: 0 !important;
+  }
+}
+
+/* Reset dynamic scaling when printing or exporting to PDF */
+@media print {
+  .sticker-scale-wrapper {
+    width: auto !important;
+    height: auto !important;
+    transform: none !important;
+    overflow: visible !important;
+  }
+}
+
+.pdf-exporting .sticker-scale-wrapper {
+  width: auto !important;
+  height: auto !important;
+  transform: none !important;
+  overflow: visible !important;
+}
+
+.pdf-exporting#invoice-pdf-document,
+.pdf-exporting #invoice-pdf-document {
+  transform: none !important;
+  width: 210mm !important;
+  height: 297mm !important;
+}
+
+/* PDF Exporting Overrides */
+.pdf-exporting .print\:hidden,
+.pdf-exporting [class*="print:hidden"],
+.pdf-exporting .export-hidden {
+  display: none !important;
+}
+
+.pdf-exporting .sticker-sheet-grid {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.pdf-exporting .empty-sticker-box {
+  visibility: hidden !important;
+  opacity: 0 !important;
+  border: none !important;
+  border-width: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+.pdf-exporting input,
+.pdf-exporting textarea {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+/* Hide all input and textarea placeholders when exporting to PDF */
+.pdf-exporting input::placeholder,
+.pdf-exporting textarea::placeholder {
+  color: transparent !important;
+  opacity: 0 !important;
+}
+
+/* Read Only / Lock Document View Mode styles */
+.is-readonly input,
+.is-readonly textarea,
+.is-readonly select {
+  pointer-events: none !important;
+  background-color: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  outline: none !important;
+  cursor: default !important;
+}
+
+.is-readonly input::placeholder,
+.is-readonly textarea::placeholder {
+  color: transparent !important;
+  opacity: 0 !important;
+}
+
+.is-readonly button,
+.is-readonly .print\:hidden,
+.is-readonly [class*="print:hidden"] {
+  display: none !important;
+}
+
+/* Inline editable placeholder styling */
+.inline-editable {
+  display: inline;
+  min-width: 20px;
+  border-bottom: 1px dotted #94a3b8; /* slate-400 */
+}
+
+/* Avoid double dotted lines when nested inside wrappers that already have dotted or bottom borders */
+.border-dotted .inline-editable,
+.border-b-dotted .inline-editable,
+[class*="border-dotted"] .inline-editable,
+[class*="border-b"] .inline-editable {
+  border-bottom: none !important;
+}
+
+.inline-editable:empty::before {
+  content: attr(placeholder);
+  color: #cbd5e1; /* slate-300 */
+  font-weight: normal;
+  font-style: italic;
+  cursor: text;
+}
+
+/* Hide placeholders when printing/exporting or read-only */
+.pdf-exporting .inline-editable:empty::before,
+.is-readonly .inline-editable:empty::before {
+  content: "" !important;
+}
+
+.is-readonly .inline-editable {
+  pointer-events: none !important;
+  border-bottom-color: transparent !important;
+  cursor: default !important;
+}

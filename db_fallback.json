@@ -1,0 +1,390 @@
+{
+  "invoice": [],
+  "quote": [],
+  "voucher": [
+    {
+      "id": "VOUCHER-12067",
+      "meta": {
+        "invoiceNumber": "12067",
+        "poNumber": "",
+        "issueDate": "2026-10-05",
+        "dueDate": "2026-10-12",
+        "balance": ""
+      },
+      "business": {
+        "name": "DESIGN PRINTING SERVICES CO., LTD.",
+        "email": "dpsmap@gmail.com, admin@dpsmap.com",
+        "phone": "(95-1) 20 40 20, (95-9) 774 20 40 20, 775 20 40 20",
+        "address": "Yae Kyaw Complex, Room No.307, 3rd Floor, Yae Kyaw Road, Pazundaung Township, Yangon.",
+        "website": "www.dpsmap.com",
+        "taxId": "Tel/Fax: (95-1) 245 230, 381 200",
+        "signatureName": "For D.P.S Co.,Ltd."
+      },
+      "client": {
+        "name": "U Tin Latt",
+        "email": "",
+        "phone": "-",
+        "address": "-"
+      },
+      "items": [
+        {
+          "id": "item-init-1",
+          "description": "Domain Extension\nmegasupplies-ygn.com\n13-Sept-2026 to 13-Sept-2027",
+          "quantity": 1,
+          "price": 80000,
+          "taxRate": 0
+        }
+      ],
+      "payment": {
+        "bankName": "KBZ Bank, CB Bank, AYA Bank",
+        "accountName": "U Aye Min Oo",
+        "accountNumber": "K pay - 09 5030177\nName - U Aye Min Oo\nAYA Bank A/C No - 20011362671\nName - U Aye Min Oo\nCB Bank A/C No.-2001600100020796\nName - U Aye Min Oo\nKBZ Bank A/C No.-07810100400995701\nName - U Aye Min Oo",
+        "routingNumber": "",
+        "swiftCode": "",
+        "paymentTerms": "A - All currency in Kyats. We accept Cash, Bank Transfer.\nB - Balance must be paid within 7 days.\nC - Company reserve the right to charge interest of 3% per week if the balance is not paid within 7 days.",
+        "additionalNotes": "D.P.S thank you very much."
+      },
+      "design": {
+        "templateId": "dps",
+        "fontStyle": "font-sans",
+        "primaryColor": "#0b3c5d",
+        "accentColor": "#328cc1",
+        "textColor": "#1d2731",
+        "showHeaderWave": false,
+        "showSignature": true,
+        "showPaymentDetails": true,
+        "columnVisibility": {
+          "description": true,
+          "quantity": true,
+          "price": true,
+          "tax": false,
+          "total": true
+        }
+      },
+      "currency": "Kyats",
+      "globalTaxRate": 0,
+      "globalDiscountRate": 0,
+      "shipping": 0,
+      "subtotal": 80000,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "total": 80000,
+      "createdAt": "2026-10-05"
+    },
+    {
+      "id": "VOUCHER-12066",
+      "meta": {
+        "invoiceNumber": "12066",
+        "poNumber": "",
+        "issueDate": "2026-10-05",
+        "dueDate": "2026-10-12",
+        "balance": ""
+      },
+      "business": {
+        "name": "DESIGN PRINTING SERVICES CO., LTD.",
+        "email": "dpsmap@gmail.com, admin@dpsmap.com",
+        "phone": "(95-1) 20 40 20, (95-9) 774 20 40 20, 775 20 40 20",
+        "address": "Yae Kyaw Complex, Room No.307, 3rd Floor, Yae Kyaw Road, Pazundaung Township, Yangon.",
+        "website": "www.dpsmap.com",
+        "taxId": "Tel/Fax: (95-1) 245 230, 381 200",
+        "signatureName": "For D.P.S Co.,Ltd."
+      },
+      "client": {
+        "name": "Leap Motor",
+        "email": "",
+        "phone": "-",
+        "address": "-"
+      },
+      "items": [
+        {
+          "id": "item-init-1",
+          "description": "GPS VL 149 \nIMEI: 050589\n051710",
+          "quantity": 2,
+          "price": 240000,
+          "taxRate": 0
+        }
+      ],
+      "payment": {
+        "bankName": "KBZ Bank, CB Bank, AYA Bank",
+        "accountName": "U Aye Min Oo",
+        "accountNumber": "K pay - 09 5030177\nName - U Aye Min Oo\nAYA Bank A/C No - 20011362671\nName - U Aye Min Oo\nCB Bank A/C No.-2001600100020796\nName - U Aye Min Oo\nKBZ Bank A/C No.-07810100400995701\nName - U Aye Min Oo",
+        "routingNumber": "",
+        "swiftCode": "",
+        "paymentTerms": "A - All currency in Kyats. We accept Cash, Bank Transfer.\nB - Balance must be paid within 7 days.\nC - Company reserve the right to charge interest of 3% per week if the balance is not paid within 7 days.",
+        "additionalNotes": "D.P.S thank you very much."
+      },
+      "design": {
+        "templateId": "dps",
+        "fontStyle": "font-sans",
+        "primaryColor": "#0b3c5d",
+        "accentColor": "#328cc1",
+        "textColor": "#1d2731",
+        "showHeaderWave": false,
+        "showSignature": true,
+        "showPaymentDetails": true,
+        "columnVisibility": {
+          "description": true,
+          "quantity": true,
+          "price": true,
+          "tax": false,
+          "total": true
+        }
+      },
+      "currency": "Kyats",
+      "globalTaxRate": 0,
+      "globalDiscountRate": 0,
+      "shipping": 0,
+      "subtotal": 480000,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "total": 480000,
+      "createdAt": "2026-10-05"
+    },
+    {
+      "id": "VOUCHER-12065",
+      "meta": {
+        "invoiceNumber": "12065",
+        "poNumber": "",
+        "issueDate": "2026-10-02",
+        "dueDate": "2026-10-09",
+        "balance": "",
+        "advance": "Kpay:650,000"
+      },
+      "business": {
+        "name": "DESIGN PRINTING SERVICES CO., LTD.",
+        "email": "dpsmap@gmail.com, admin@dpsmap.com",
+        "phone": "(95-1) 20 40 20, (95-9) 774 20 40 20, 775 20 40 20",
+        "address": "Yae Kyaw Complex, Room No.307, 3rd Floor, Yae Kyaw Road, Pazundaung Township, Yangon.",
+        "website": "www.dpsmap.com",
+        "taxId": "Tel/Fax: (95-1) 245 230, 381 200",
+        "signatureName": "For D.P.S Co.,Ltd."
+      },
+      "client": {
+        "name": "Khant Zaw",
+        "email": "",
+        "phone": "-",
+        "address": "-"
+      },
+      "items": [
+        {
+          "id": "item-init-1",
+          "description": "Myanmar Map(M) + Roll Up Stand",
+          "quantity": 1,
+          "price": 650000,
+          "taxRate": 0
+        },
+        {
+          "id": "item-1790918925086",
+          "description": "စစ်ကိုင်းတိုင်း (M) vinyl 3'x4'",
+          "quantity": 1,
+          "price": 180000,
+          "taxRate": 0
+        },
+        {
+          "id": "item-1790918946110",
+          "description": "ကန့်ဘလူခရိုင်M) vinyl 5'x4'",
+          "quantity": 1,
+          "price": 300000,
+          "taxRate": 0
+        },
+        {
+          "id": "item-1790918982462",
+          "description": "ကန့်ဘလူမြို့နယ် Contour Map vinyl 5'x4' + Service charges",
+          "quantity": 1,
+          "price": 500000,
+          "taxRate": 0
+        },
+        {
+          "id": "item-1790919031086",
+          "description": "ကျွန်းလှ Contour map 4'x4' +Service Charges",
+          "quantity": 1,
+          "price": 480000,
+          "taxRate": 0
+        }
+      ],
+      "payment": {
+        "bankName": "KBZ Bank, CB Bank, AYA Bank",
+        "accountName": "U Aye Min Oo",
+        "accountNumber": "K pay - 09 5030177\nName - U Aye Min Oo\nAYA Bank A/C No - 20011362671\nName - U Aye Min Oo\nCB Bank A/C No.-2001600100020796\nName - U Aye Min Oo\nKBZ Bank A/C No.-07810100400995701\nName - U Aye Min Oo",
+        "routingNumber": "",
+        "swiftCode": "",
+        "paymentTerms": "A - All currency in Kyats. We accept Cash, Bank Transfer.\nB - Balance must be paid within 7 days.\nC - Company reserve the right to charge interest of 3% per week if the balance is not paid within 7 days.",
+        "additionalNotes": "D.P.S thank you very much."
+      },
+      "design": {
+        "templateId": "dps",
+        "fontStyle": "font-sans",
+        "primaryColor": "#0b3c5d",
+        "accentColor": "#328cc1",
+        "textColor": "#1d2731",
+        "showHeaderWave": false,
+        "showSignature": true,
+        "showPaymentDetails": true,
+        "columnVisibility": {
+          "description": true,
+          "quantity": true,
+          "price": true,
+          "tax": false,
+          "total": true
+        }
+      },
+      "currency": "Kyats",
+      "globalTaxRate": 0,
+      "globalDiscountRate": 0,
+      "shipping": 0,
+      "subtotal": 2110000,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "total": 2110000,
+      "createdAt": "2026-10-02"
+    },
+    {
+      "id": "VOUCHER-12064",
+      "meta": {
+        "invoiceNumber": "12064",
+        "poNumber": "",
+        "issueDate": "2026-10-02",
+        "dueDate": "2026-10-09",
+        "balance": ""
+      },
+      "business": {
+        "name": "DESIGN PRINTING SERVICES CO., LTD.",
+        "email": "dpsmap@gmail.com, admin@dpsmap.com",
+        "phone": "(95-1) 20 40 20, (95-9) 774 20 40 20, 775 20 40 20",
+        "address": "Yae Kyaw Complex, Room No.307, 3rd Floor, Yae Kyaw Road, Pazundaung Township, Yangon.",
+        "website": "www.dpsmap.com",
+        "taxId": "Tel/Fax: (95-1) 245 230, 381 200",
+        "signatureName": "For D.P.S Co.,Ltd."
+      },
+      "client": {
+        "name": "Maung Gyi",
+        "email": "",
+        "phone": " 09-263153580",
+        "address": "အမှတ် (26/C),ဒီပဲရင်းဝန်ထောက်ဦးမြဲလမ်း၊စက်မှုဇုန် 4,လှိုင်သာယာပါ "
+      },
+      "items": [
+        {
+          "id": "item-init-1",
+          "description": "Yangon tsp Book Sr 3856-3864",
+          "quantity": 6,
+          "price": 35000,
+          "taxRate": 0
+        },
+        {
+          "id": "item-1790912420088",
+          "description": "Yangon Tsp Book ",
+          "quantity": 3,
+          "price": "FOC",
+          "taxRate": 0
+        }
+      ],
+      "payment": {
+        "bankName": "KBZ Bank, CB Bank, AYA Bank",
+        "accountName": "U Aye Min Oo",
+        "accountNumber": "K pay - 09 5030177\nName - U Aye Min Oo\nAYA Bank A/C No - 20011362671\nName - U Aye Min Oo\nCB Bank A/C No.-2001600100020796\nName - U Aye Min Oo\nKBZ Bank A/C No.-07810100400995701\nName - U Aye Min Oo",
+        "routingNumber": "",
+        "swiftCode": "",
+        "paymentTerms": "A - All currency in Kyats. We accept Cash, Bank Transfer.\nB - Balance must be paid within 7 days.\nC - Company reserve the right to charge interest of 3% per week if the balance is not paid within 7 days.",
+        "additionalNotes": "D.P.S thank you very much."
+      },
+      "design": {
+        "templateId": "dps",
+        "fontStyle": "font-sans",
+        "primaryColor": "#0b3c5d",
+        "accentColor": "#328cc1",
+        "textColor": "#1d2731",
+        "showHeaderWave": false,
+        "showSignature": true,
+        "showPaymentDetails": true,
+        "columnVisibility": {
+          "description": true,
+          "quantity": true,
+          "price": true,
+          "tax": false,
+          "total": true
+        }
+      },
+      "currency": "Kyats",
+      "globalTaxRate": 0,
+      "globalDiscountRate": 0,
+      "shipping": 0,
+      "subtotal": 210000,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "total": 210000,
+      "createdAt": "2026-10-02"
+    },
+    {
+      "id": "VOUCHER-12063",
+      "meta": {
+        "invoiceNumber": "12063",
+        "poNumber": "",
+        "issueDate": "2026-10-01",
+        "dueDate": "2026-10-08",
+        "balance": ""
+      },
+      "business": {
+        "name": "DESIGN PRINTING SERVICES CO., LTD.",
+        "email": "dpsmap@gmail.com, admin@dpsmap.com",
+        "phone": "(95-1) 20 40 20, (95-9) 774 20 40 20, 775 20 40 20",
+        "address": "Yae Kyaw Complex, Room No.307, 3rd Floor, Yae Kyaw Road, Pazundaung Township, Yangon.",
+        "website": "www.dpsmap.com",
+        "taxId": "Tel/Fax: (95-1) 245 230, 381 200",
+        "signatureName": "For D.P.S Co.,Ltd."
+      },
+      "client": {
+        "name": "ခင်ဂျောင် ဆိုင်းလတ်အောင်",
+        "email": "",
+        "phone": "-",
+        "address": "-"
+      },
+      "items": [
+        {
+          "id": "item-init-1",
+          "description": "ပူတာအိုမြို့နယ် Soft Copy PDF ",
+          "quantity": 1,
+          "price": 350000,
+          "taxRate": 0
+        }
+      ],
+      "payment": {
+        "bankName": "KBZ Bank, CB Bank, AYA Bank",
+        "accountName": "U Aye Min Oo",
+        "accountNumber": "K pay - 09 5030177\nName - U Aye Min Oo\nAYA Bank A/C No - 20011362671\nName - U Aye Min Oo\nCB Bank A/C No.-2001600100020796\nName - U Aye Min Oo\nKBZ Bank A/C No.-07810100400995701\nName - U Aye Min Oo",
+        "routingNumber": "",
+        "swiftCode": "",
+        "paymentTerms": "A - All currency in Kyats. We accept Cash, Bank Transfer.\nB - Balance must be paid within 7 days.\nC - Company reserve the right to charge interest of 3% per week if the balance is not paid within 7 days.",
+        "additionalNotes": "D.P.S thank you very much."
+      },
+      "design": {
+        "templateId": "dps",
+        "fontStyle": "font-sans",
+        "primaryColor": "#0b3c5d",
+        "accentColor": "#328cc1",
+        "textColor": "#1d2731",
+        "showHeaderWave": false,
+        "showSignature": true,
+        "showPaymentDetails": true,
+        "columnVisibility": {
+          "description": true,
+          "quantity": true,
+          "price": true,
+          "tax": false,
+          "total": true
+        }
+      },
+      "currency": "Kyats",
+      "globalTaxRate": 0,
+      "globalDiscountRate": 0,
+      "shipping": 0,
+      "subtotal": 350000,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "total": 350000,
+      "createdAt": "2026-10-01"
+    }
+  ],
+  "receipt": [],
+  "pos": [],
+  "sticker": []
+}
